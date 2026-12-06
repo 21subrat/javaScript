@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Manager</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-[#111111] text-white min-h-screen font-sans">
+
+    <div class="w-full px-5 md:px-8 py-9">
+
+        <!-- Add User Form -->
+        <div class="max-w-[480px] mx-auto mb-11
+                    bg-[#252525] border border-[#414141]
+                    rounded-2xl p-7 md:p-8
+                    shadow-xl">
+
+            <h1 class="text-3xl font-bold text-center mb-7">
+                Add User
+            </h1>
+
+            <form>
+
+                <!-- Name -->
+                <div  class="mb-5">
+                    <label class="block text-sm font-semibold mb-2">
+                        Name
+                    </label>
+
+                    <input id="name" name="username"
+                        type="text"
+                        placeholder="Enter your name"
+                        class="w-full bg-[#3a3a3a] border border-[#454545]
+                               rounded-md px-4 py-3 outline-none
+                               focus:border-gray-400 transition"
+                    >
+                </div>
+
+                <!-- Role -->
+                <div  class="mb-5">
+                    <label class="block text-sm font-semibold mb-2">
+                        Role
+                    </label>
+
+                    <input id="role" name="role"
+                        type="text"
+                        placeholder="Enter your role"
+                        class="w-full bg-[#3a3a3a] border border-[#454545]
+                               rounded-md px-4 py-3 outline-none
+                               focus:border-gray-400 transition"
+                    >
+                </div>
+
+                <!-- Bio -->
+                <div  class="mb-5">
+                    <label class="block text-sm font-semibold mb-2">
+                        Bio
+                    </label>
+
+                    <textarea id="bio" name="bio"
+                        placeholder="Write something about yourself"
+                        class="w-full h-24 bg-[#3a3a3a]
+                               border border-[#454545] rounded-md
+                               px-4 py-3 outline-none resize-y
+                               focus:border-gray-400 transition"
+                    ></textarea>
+                </div>
+
+                <!-- Photo URL -->
+                <div class="mb-7">
+                    <label class="block text-sm font-semibold mb-2">
+                        Photo URL
+                    </label>
+
+                    <input id="photo" name="photo"
+                        type="url"
+                        placeholder="Enter image URL"
+                        class="w-full bg-[#3a3a3a] border border-[#454545]
+                               rounded-md px-4 py-3 outline-none
+                               focus:border-gray-400 transition"
+                    >
+                </div>
+
+                <!-- Submit -->
+                <button
+                    type="submit"
+                    class="w-full bg-[#292929] border border-[#414141]
+                           rounded-md py-3 font-semibold
+                           hover:bg-[#444444] transition duration-300
+                           cursor-pointer"
+                >
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Users Section -->
+        <div class=" users grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+            
+        </div>
+            
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
